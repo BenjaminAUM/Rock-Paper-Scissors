@@ -1,0 +1,3 @@
+﻿  rock paper scissors.cpp
+C:\Users\bpowel11\source\repos\rock paper scissors\rock paper scissors\rock paper scissors.cpp(10,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  rock paper scissors.vcxproj -> C:\Users\bpowel11\source\repos\rock paper scissors\x64\Debug\rock paper scissors.exe
